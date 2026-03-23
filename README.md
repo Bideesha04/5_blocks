@@ -191,14 +191,3 @@ The `is_valid()` method checks:
 Re-hashing the original description and comparing it against the stored hash lets you confirm whether evidence has been modified after submission.
 
 ---
-
-## 🔧 Configuration
-
-In `blockchain.py`, you can change the mining difficulty:
-
-```python
-class ForensicBlockchain:
-    DIFFICULTY = 2  # Increase for stronger proof-of-work (e.g., 4 or 5)
-```
-
-
